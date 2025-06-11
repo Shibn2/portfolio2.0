@@ -8,19 +8,38 @@ export const experiences = {
     barChartContentList: [
       {
         label: "HTML & CSS",
-        percentage: 30,
+        percentage: 20,
+      },
+
+      {
+        label: "ReactJs | Javascript",
+        percentage: 20,
       },
       {
-        label: "Content Stack",
+        label: "Kotlin",
         percentage: 10,
       },
       {
-        label: "ReactJs | Javascript",
-        percentage: 30,
+        label: "DSA",
+        percentage: 10,
       },
       {
-        label: "ExpressJs NodeJs",
-        percentage: 30,
+        label: "Webpack",
+        percentage: 10,
+      },
+      {
+        label: "Scala",
+        percentage: 10,
+      },
+      {
+        label: "Hadoop | Sql",
+        percentage: 10,
+      },
+    ],
+    optionalBarItems: [
+      {
+        label: "Individual contributer",
+        percentage: 100,
       },
     ],
     exp: [
@@ -45,6 +64,24 @@ export const experiences = {
       {
         label: "ExpressJs NodeJs",
         percentage: 30,
+      },
+      {
+        label: "Content Stack",
+        percentage: 10,
+      },
+    ],
+    optionalBarItems: [
+      {
+        label: "Individual contributer",
+        percentage: 60,
+      },
+      {
+        label: "Tech lead",
+        percentage: 30,
+      },
+      {
+        label: "Project Management",
+        percentage: 10,
       },
     ],
     exp: [
@@ -75,6 +112,7 @@ Led a POD responsible for core features such as the homepage, cart, analytics, a
         percentage: 30,
       },
     ],
+    optionalBarItems: [],
     exp: [
       `The Children’s Place – E-commerce for Kids' Apparel
 
@@ -98,6 +136,7 @@ Contributed to the development of The Children’s Place, a leading online platf
         percentage: 30,
       },
     ],
+    optionalBarItems: [],
     exp: [
       `MGM – Hotel & Resort Booking Platform
 
@@ -123,6 +162,7 @@ Technologies: React.js, Redux, Node.js, Express.js, GraphQL, Contentstack, Googl
         percentage: 30,
       },
     ],
+    optionalBarItems: [],
     exp: [
       `Appreciations: Innovators award for ceat tyres project- built factory mess system, conducted trainings,  and prototype selected for internal cms application.`,
       `MES Application for CEAT Tires: Industrial application use for tire industry automation and real time monitoring.
