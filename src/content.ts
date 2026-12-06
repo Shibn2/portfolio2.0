@@ -3,6 +3,51 @@ import sapient from "./assets/images/sapient.jpg";
 import agoda from "./assets/images/agoda.webp";
 
 export const experiences = {
+  dataflow: {
+    // TODO: add a Dataflow Group / Nineleaps logo to src/assets/images and import it here.
+    image: "",
+    barChartContentList: [
+      {
+        label: "NextJs | ReactJs",
+        percentage: 30,
+      },
+      {
+        label: "TypeScript",
+        percentage: 20,
+      },
+      {
+        label: "BFF",
+        percentage: 20,
+      },
+      {
+        label: "AWS Lambda | DynamoDB",
+        percentage: 20,
+      },
+      {
+        label: "CloudWatch Log Insights",
+        percentage: 10,
+      },
+    ],
+    optionalBarItems: [
+      {
+        label: "Individual contributer",
+        percentage: 70,
+      },
+      {
+        label: "Production support",
+        percentage: 30,
+      },
+    ],
+    exp: [
+      `Principal Engineer – Frontend / BFF | Sep 2025 – Sep 2026 | Bengaluru, India
+
+Appreciations: Quick learning, Technology expertise.`,
+      `Designed and developed Backend-for-Frontend functionality for Dataflow Group's core credential verification workflows, and designed and implemented an end-to-end module. Worked on data access and verification-related workflows.`,
+      `Handled incident analysis and debugging during on-call rotations, and led production monitoring, root-cause analysis, and performance troubleshooting. Collaborated closely with backend, product, and platform teams to deliver reliable, compliant features.`,
+      `Technologies: Next.js, React.js, TypeScript, AWS DynamoDB, AWS Lambda, CloudWatch Log Insights.`,
+    ],
+    subTitle: "Nineleaps (Client: Dataflow Group)",
+  },
   agoda: {
     image: agoda,
     barChartContentList: [

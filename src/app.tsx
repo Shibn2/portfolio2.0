@@ -17,10 +17,12 @@ const App = () => {
 
     return <>
     <div className='app'  >
+        <div className="home-title"><HomeTitle/></div>
         <section className="home-page">
-            <div className="home-flower"><HomeFlower/></div>
-            <div className="home-bird"><FlyingBird/></div>
-            <div className="home-title"><HomeTitle/></div>
+            <div className="home-left-panel">
+                <div className="home-flower"><HomeFlower/></div>
+                <div className="home-bird"><FlyingBird/></div>
+            </div>
             <div className="home-profile"><HomeProfile /></div>
         </section>
         <section className='experience-page'>
