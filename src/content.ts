@@ -1,11 +1,11 @@
 import accenture from "./assets/images/accenture.webp";
 import sapient from "./assets/images/sapient.jpg";
 import agoda from "./assets/images/agoda.webp";
+import dataflow from "./assets/images/dataflowgroup_logo.png";
 
 export const experiences = {
   dataflow: {
-    // TODO: add a Dataflow Group / Nineleaps logo to src/assets/images and import it here.
-    image: "",
+    image: dataflow,
     barChartContentList: [
       {
         label: "NextJs | ReactJs",
