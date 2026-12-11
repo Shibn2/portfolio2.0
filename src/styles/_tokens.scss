@@ -1,0 +1,108 @@
+// Design tokens: the single source of raw values for the portfolio.
+// Components should not use these directly; use the semantic CSS custom
+// properties from _theme.scss (var(--ds-...)) so the theme can change in one place.
+
+// ---------------------------------------------------------------------------
+// Palette
+// ---------------------------------------------------------------------------
+$azure-mist: #ecf8f8ff;
+$parchment: #eee4e1ff;
+$almond-cream: #e7d8c9ff;
+$almond-silk: #e6beaeff;
+$camel: #b2967dff;
+$white: #ffffffff;
+
+// Text neutral. Every palette colour is too light for text (the darkest,
+// camel, is 2.78:1 on white), so text uses this dark brown taken from the
+// same warm hue. It is the only colour outside the palette.
+$espresso: #3b2f26ff;
+
+// Contrast ratios (WCAG 2.1) for the pairings the theme relies on:
+//   espresso on white          12.96  body text
+//   espresso on azure-mist     11.94  bar labels
+//   espresso on parchment      10.38  panels and achievement cards
+//   espresso on almond-cream    9.30  bar labels, chip hover
+//   espresso on almond-silk     7.62  bar labels
+//   espresso on camel           4.66  bar labels
+// Palette colours are for fills, borders and decoration only, never text.
+
+// ---------------------------------------------------------------------------
+// Spacing (4px base). Keys match the himshi_ui spacing names where they overlap.
+// ---------------------------------------------------------------------------
+$space: (
+  "2xs": 4px,
+  "xs": 8px,
+  "sm": 12px,
+  "md": 16px,
+  "lg": 32px,
+  "xl": 64px,
+  "2xl": 128px,
+);
+
+// ---------------------------------------------------------------------------
+// Typography. Font families are registered by himshi_ui/dist/main.css.
+// ---------------------------------------------------------------------------
+$font-family: (
+  "display": ("lexand-bold", sans-serif),
+  "heading": ("lexand-semi-bold", sans-serif),
+  "body": ("roboto", sans-serif),
+  "script": ("homemade", cursive),
+);
+
+$font-size: (
+  "xs": 12px,
+  "sm": 14px,
+  "md": 16px,
+  "lg": 20px,
+  "xl": 28px,
+  "2xl": 40px,
+  "3xl": 52px,
+);
+
+$line-height: (
+  "tight": 1.2,
+  "normal": 1.5,
+  "relaxed": 1.7,
+);
+
+// ---------------------------------------------------------------------------
+// Shape, elevation, motion
+// ---------------------------------------------------------------------------
+$radius: (
+  "sm": 4px,
+  "md": 8px,
+  "lg": 16px,
+  "pill": 999px,
+);
+
+$border-width: (
+  "thin": 1px,
+  "thick": 4px,
+);
+
+$shadow: (
+  "sm": 0 1px 2px rgba(59, 47, 38, 0.12),
+  "md": 0 6px 18px rgba(59, 47, 38, 0.16),
+);
+
+$duration: (
+  "fast": 150ms,
+  "normal": 300ms,
+  "slow": 600ms,
+);
+
+$easing: (
+  "standard": cubic-bezier(0.2, 0, 0, 1),
+);
+
+// ---------------------------------------------------------------------------
+// Breakpoints (same values as himshi_ui's --screen-* variables)
+// ---------------------------------------------------------------------------
+$breakpoints: (
+  "sm": 640px,
+  "md": 768px,
+  "lg": 1024px,
+  "xl": 1200px,
+);
+
+$content-max-width: 1100px;

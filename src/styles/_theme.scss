@@ -1,0 +1,79 @@
+@use "sass:map";
+@use "tokens";
+
+// Semantic theme. Tokens are exposed as CSS custom properties so components
+// (ours and himshi_ui's) read colours by role, not by palette name.
+//
+// `html:root` is used instead of `:root` on purpose: himshi_ui also declares
+// its variables on `:root`, and its stylesheet can load after ours
+// (style-loader injects at runtime). The extra specificity makes this theme
+// win regardless of load order.
+html:root {
+  // Colour roles
+  // Text roles
+  --ds-color-text: #{tokens.$espresso};
+
+  // Fill and decoration roles (never use these as text colours)
+  --ds-color-bg: #{tokens.$white};
+  --ds-color-surface: #{tokens.$parchment};
+  --ds-color-tint: #{tokens.$azure-mist};
+  --ds-color-accent: #{tokens.$camel};
+  --ds-color-highlight: #{tokens.$almond-silk};
+  --ds-color-highlight-soft: #{tokens.$almond-cream};
+  --ds-color-border: #{tokens.$camel};
+  --ds-color-focus: #{tokens.$espresso}; // camel is under 3:1 on white
+
+  // Typography
+  @each $name, $value in tokens.$font-family {
+    --ds-font-#{$name}: #{$value};
+  }
+
+  @each $name, $value in tokens.$font-size {
+    --ds-font-size-#{$name}: #{$value};
+  }
+
+  @each $name, $value in tokens.$line-height {
+    --ds-line-height-#{$name}: #{$value};
+  }
+
+  // Spacing, shape, elevation, motion
+  @each $name, $value in tokens.$space {
+    --ds-space-#{$name}: #{$value};
+  }
+
+  @each $name, $value in tokens.$radius {
+    --ds-radius-#{$name}: #{$value};
+  }
+
+  --ds-border-thin: #{map.get(tokens.$border-width, "thin")};
+  --ds-border-thick: #{map.get(tokens.$border-width, "thick")};
+
+  @each $name, $value in tokens.$shadow {
+    --ds-shadow-#{$name}: #{$value};
+  }
+
+  @each $name, $value in tokens.$duration {
+    --ds-duration-#{$name}: #{$value};
+  }
+
+  --ds-easing-standard: #{map.get(tokens.$easing, "standard")};
+  --ds-content-max-width: #{tokens.$content-max-width};
+
+  // himshi_ui variables mapped onto the theme.
+  // --primary-color also paints the card's "reveal" blocks, so it must match the page background.
+  --background-color: var(--ds-color-bg);
+  --primary-color: var(--ds-color-bg);
+  --secondary-color: var(--ds-color-text);
+  --primary-text-color: var(--ds-color-text);
+  --secondary-text-color: var(--ds-color-text);
+  --text-color: var(--ds-color-text);
+  --interactive-color: var(--ds-color-text); // camel is under 3:1 on white
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:root {
+    --ds-duration-fast: 0ms;
+    --ds-duration-normal: 0ms;
+    --ds-duration-slow: 0ms;
+  }
+}

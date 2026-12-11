@@ -1,0 +1,39 @@
+@use "sass:map";
+@use "tokens";
+
+// Mobile-first media query: @include mx.up("lg") { ... }
+@mixin up($breakpoint) {
+  $width: map.get(tokens.$breakpoints, $breakpoint);
+  @if not $width {
+    @error "Unknown breakpoint `#{$breakpoint}`. Use one of: #{map.keys(tokens.$breakpoints)}.";
+  }
+  @media screen and (min-width: $width) {
+    @content;
+  }
+}
+
+// Visible keyboard focus ring, used on every interactive element.
+@mixin focus-ring {
+  outline: var(--ds-border-thick) solid var(--ds-color-focus);
+  outline-offset: 3px;
+}
+
+// Shared text styles. Pair each with the matching font-size token.
+@mixin text-eyebrow {
+  font-family: var(--ds-font-heading);
+  font-size: var(--ds-font-size-sm);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@mixin text-heading($size: "2xl") {
+  font-family: var(--ds-font-display);
+  font-size: var(--ds-font-size-#{$size});
+  line-height: var(--ds-line-height-tight);
+}
+
+@mixin text-body {
+  font-family: var(--ds-font-body);
+  font-size: var(--ds-font-size-md);
+  line-height: var(--ds-line-height-relaxed);
+}

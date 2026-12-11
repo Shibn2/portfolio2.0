@@ -74,6 +74,10 @@ module.exports = {
           from: "node_modules/himshi_ui/dist/assets/icons",
           to: "icons", // this maps to /icons/ in browser
         },
+        {
+          from: "CNAME", // keep the custom domain on gh-pages
+          to: ".",
+        },
       ],
     }),
   ],

@@ -1,0 +1,10 @@
+// Portfolio design system entry point. Import once, from app.scss.
+//
+//   _tokens.scss           raw values (palette, spacing, type, motion, breakpoints)
+//   _theme.scss            semantic CSS custom properties (--ds-*) + himshi_ui variable mapping
+//   _mixins.scss           breakpoints, focus ring, text styles (use with @use "styles/mixins")
+//   _base.scss             global element defaults
+//   _himshi-overrides.scss theme fixes for himshi_ui parts that hard-code colours
+@use "theme";
+@use "base";
+@use "himshi-overrides";

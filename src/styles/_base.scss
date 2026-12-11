@@ -1,0 +1,38 @@
+@use "mixins" as mx;
+
+// Global element defaults built on the theme.
+// Set the page colour on <html> only. The browser paints it on the canvas,
+// below everything. A background on <body> would paint over elements with a
+// negative z-index, such as the ExperienceCard2 image frame (z-index: -1).
+html {
+  background-color: var(--ds-color-bg);
+}
+
+body {
+  color: var(--ds-color-text);
+}
+
+::selection {
+  background-color: var(--ds-color-highlight-soft);
+  color: var(--ds-color-text);
+}
+
+a {
+  color: var(--ds-color-text);
+  text-decoration: underline;
+  text-decoration-color: var(--ds-color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--ds-duration-fast) var(--ds-easing-standard);
+
+  &:hover {
+    text-decoration-color: var(--ds-color-highlight);
+  }
+}
+
+a,
+button {
+  &:focus-visible {
+    @include mx.focus-ring;
+  }
+}
